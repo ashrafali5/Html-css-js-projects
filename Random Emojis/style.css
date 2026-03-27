@@ -1,0 +1,19 @@
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: #071828;
+}
+#emoji {
+  font-size: 10rem;
+  cursor: pointer;
+  filter: grayscale(1);
+  /* transition-property: transform, filter; */
+  transition-duration: 200ms;
+}
+#emoji:hover {
+  filter: grayscale(0);
+  transform: scale(1.3);
+}
